@@ -1,3 +1,6 @@
+The next source code is written in Mad Basic, it's a recursive function of fibonacci.
+***
+
 `program fibo;
 
 methods:
