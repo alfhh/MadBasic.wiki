@@ -1,3 +1,3 @@
-# MadBasic Wiki
+# Mad Basic User manual
 
-MadBasic es un lenguaje orientado a objectos el cual tiene como objetivo ayudar a personas que están empezando a trabajar con el paradigma orientado a objetos, generando al final de la ejecución el diagrama de clases del código fuente.
+MadBasic is a object oriented programming language with the purpose of helping high school students to understand easier the object oriented paradigm. The key feature of Mad Basic is it can generate the diagram class of the current source code, making easier for the student to notice if he correctly knows how to use objects and classes.
