@@ -1,1 +1,1 @@
-Developed by Mad Devs
+Developed by Mad Devs (Sánchez - Hinojosa) 2016
