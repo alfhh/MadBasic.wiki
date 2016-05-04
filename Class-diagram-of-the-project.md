@@ -1,0 +1,1 @@
+![Diagram](https://github.com/alfhh/MadBasic/blob/master/MadBasicClassDiagram.png)
